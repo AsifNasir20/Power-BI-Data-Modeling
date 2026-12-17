@@ -18,7 +18,7 @@ After organizing the tables and creating relationships step by step, I developed
 
 ## Power BI Project File
 
-[Download / View Power BI File](Power BI File/powerbi_data_modelling.pbix)
+[Download / View Power BI File](Power_BI_File/powerbi_data_modelling.pbix)
 
 ## Key Concepts Covered
 
