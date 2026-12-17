@@ -18,7 +18,7 @@ After organizing the tables and creating relationships step by step, I developed
 
 ## Power BI Project File
 
-[Download / View Power BI File](Power%20BI%20Data%20Modeling.pbix)
+[Download / View Power BI File](Power BI File/powerbi_data_modelling.pbix)
 
 ## Key Concepts Covered
 
@@ -28,6 +28,7 @@ After organizing the tables and creating relationships step by step, I developed
 - Cardinality
 - Cross-filter Direction
 - Data Model Organization
+- Security (RLS)
 
 ## About Me
 
